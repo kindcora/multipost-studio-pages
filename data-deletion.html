@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Data deletion instructions for MultiPost Studio.">
+    <title>Data Deletion — MultiPost Studio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">MultiPost <span>Studio</span></a>
+        <div class="nav-links">
+          <a href="index.html">Product</a>
+          <a href="guide.html">Guide</a>
+          <a href="support.html">Support</a>
+          <a href="data-deletion.html" aria-current="page">Delete Data</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="policy">
+      <p class="eyebrow">Account control</p>
+      <h1>Data Deletion Instructions</h1>
+      <p class="lede">Remove connected-platform authorization and all local MultiPost Studio data from your Windows device.</p>
+
+      <article class="policy-content">
+        <h2>Before deleting</h2>
+        <p>
+          Deleting local data permanently removes saved account tokens, configuration, logs, and publishing history from this
+          Windows account. It does not delete videos already uploaded to or published on TikTok, YouTube, or Facebook.
+        </p>
+
+        <h2>Delete all local application data</h2>
+        <ol class="steps">
+          <li><strong>Disable background publishing</strong>Open Account Connections and turn off the Windows background publisher so no scheduled job starts during deletion.</li>
+          <li><strong>Cancel unwanted jobs</strong>Open Schedule &amp; Queue and cancel any queued job that should not run.</li>
+          <li><strong>Disconnect each platform</strong>Use Disconnect for TikTok, YouTube, and Facebook. TikTok and YouTube first attempt token revocation; Facebook removes its locally stored Page token.</li>
+          <li><strong>Close MultiPost Studio</strong>Confirm that the application and its background process are no longer running.</li>
+          <li><strong>Delete the local folder</strong>In Windows File Explorer, enter <code>%LOCALAPPDATA%</code> in the address bar and permanently delete the <code>MultiPostStudio</code> folder.</li>
+          <li><strong>Revoke connected-app access</strong>Check the connected-app or security settings of TikTok, Google, and Meta and revoke any remaining MultiPost Studio authorization.</li>
+        </ol>
+
+        <h2>What this removes</h2>
+        <ul>
+          <li>Locally encrypted OAuth tokens, refresh tokens, Page tokens, and supplied API client secrets.</li>
+          <li>Local configuration, account identifiers, captions, schedules, job history, platform status, and logs.</li>
+        </ul>
+
+        <h2>What this does not remove</h2>
+        <ul>
+          <li>Videos or drafts already transferred to a third-party platform.</li>
+          <li>Published posts, comments, or platform account information held by TikTok, Google, YouTube, Meta, or Facebook.</li>
+        </ul>
+        <p>Delete those items directly in the relevant platform. MultiPost Studio does not operate a backend that holds a second copy of local application data, so the operator cannot remotely erase files stored only on the user's PC.</p>
+
+        <h2>Need help?</h2>
+        <p>
+          Open a request on the <a href="https://github.com/kindcora/multipost-studio-pages/issues">public support tracker</a>.
+          Do not include passwords, tokens, client secrets, or private media.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>&copy; 2026 MultiPost Studio</p>
+        <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
